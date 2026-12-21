@@ -1,0 +1,7 @@
+# 컴파일 결과물
+a.out
+*.o
+*.exe
+*.out
+hello
+name
